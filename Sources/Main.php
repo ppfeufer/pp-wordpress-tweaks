@@ -2,7 +2,7 @@
 
 namespace Ppfeufer\Plugin\WordPressTweaks;
 
-use Ppfeufer\Plugin\WordPressTweaks\Libs\YahnisElsts\PluginUpdateChecker\v5p7\PucFactory;
+use Ppfeufer\Plugin\WordPressTweaks\Libs\YahnisElsts\PluginUpdateChecker\v6p0\PucFactory;
 
 /**
  * Main plugin class
